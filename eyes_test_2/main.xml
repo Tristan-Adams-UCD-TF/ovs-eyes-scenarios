@@ -249,7 +249,6 @@
 			</general>
 			<eyes>
 				<state>normal</state>
-				<right_state>comatose</right_state>
 			</eyes>
 		</init>
 		<triggers>
@@ -262,7 +261,8 @@
 
 	<scene>
 		<!-- Scene 2: Both eyes obtunded (state defaults), then per-eye overrides.
-		     Tests: state defaults + right_pupil override + left_nystagmus override.
+		     Tests: state defaults + right_pupil override + left_nystagmus override
+		     + symmetric plr_exposed/plr_consensual overrides.
 		     Trigger: shock advances to Scene 3. -->
 		<title>Scene 2 - Obtunded</title>
 		<id>2</id>
@@ -271,6 +271,8 @@
 				<state>obtunded</state>
 				<right_pupil>35</right_pupil>
 				<left_nystagmus>very_slow</left_nystagmus>
+				<plr_exposed>partial</plr_exposed>
+				<plr_consensual>none</plr_consensual>
 			</eyes>
 		</init>
 		<triggers>
