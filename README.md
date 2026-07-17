@@ -26,10 +26,10 @@ Defaults applied by state:
 
 | state     | lid     | move        | position | blink               | pupil | plr_exposed | plr_consensual | menace       | palpebral    | nystagmus |
 |-----------|---------|-------------|----------|---------------------|-------|-------------|----------------|--------------|--------------|-----------|
-| normal    | open    | normal      | center   | normal              | 70    | normal      | normal         | normal       | normal       | normal    |
-| obtunded  | partial | infreq_slow | center   | partial_infreq_slow | 50    | normal      | normal         | slow_partial | normal       | normal    |
-| stuporous | partial | none        | center   | none                | 20    | none        | none           | none         | slow_partial | slow      |
-| comatose  | partial | none        | center   | none                | 85    | none        | none           | none         | none         | none      |
+| normal    | open    | normal      | center   | normal              | 40    | normal      | normal         | normal       | normal       | normal    |
+| obtunded  | partial | infreq_slow | center   | partial_infreq_slow | 40    | normal      | normal         | slow_partial | normal       | normal    |
+| stuporous | partial | none        | center   | none                | 10    | none        | none           | none         | slow_partial | slow      |
+| comatose  | partial | none        | center   | none                | 70    | none        | none           | none         | none         | none      |
 
 ---
 
